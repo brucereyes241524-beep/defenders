@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#020818"/>
+  <!-- Stars -->
+  <circle cx="80" cy="60" r="3" fill="white" opacity="0.8"/>
+  <circle cx="200" cy="30" r="2" fill="white" opacity="0.6"/>
+  <circle cx="380" cy="80" r="3" fill="white" opacity="0.7"/>
+  <circle cx="450" cy="40" r="2" fill="white" opacity="0.5"/>
+  <circle cx="320" cy="100" r="2" fill="white" opacity="0.6"/>
+  <!-- Alien -->
+  <rect x="176" y="120" width="160" height="110" rx="8" fill="#ff003c"/>
+  <rect x="144" y="148" width="50" height="54" rx="6" fill="#ff003c"/>
+  <rect x="318" y="148" width="50" height="54" rx="6" fill="#ff003c"/>
+  <rect x="156" y="100" width="200" height="36" rx="6" fill="#ff003c"/>
+  <!-- Eyes -->
+  <ellipse cx="216" cy="158" rx="24" ry="28" fill="white"/>
+  <ellipse cx="296" cy="158" rx="24" ry="28" fill="white"/>
+  <circle cx="222" cy="162" r="14" fill="#000"/>
+  <circle cx="302" cy="162" r="14" fill="#000"/>
+  <circle cx="228" cy="156" r="5" fill="white"/>
+  <circle cx="308" cy="156" r="5" fill="white"/>
+  <!-- Tentacles -->
+  <rect x="180" y="230" width="22" height="36" rx="6" fill="#ff003c"/>
+  <rect x="220" y="230" width="22" height="48" rx="6" fill="#ff003c"/>
+  <rect x="260" y="230" width="22" height="36" rx="6" fill="#ff003c"/>
+  <rect x="300" y="230" width="22" height="48" rx="6" fill="#ff003c"/>
+  <rect x="340" y="230" width="22" height="36" rx="6" fill="#ff003c"/>
+  <!-- Player ship -->
+  <polygon points="256,340 206,400 306,400" fill="#00f5ff"/>
+  <rect x="196" y="390" width="36" height="20" rx="4" fill="#005588"/>
+  <rect x="280" y="390" width="36" height="20" rx="4" fill="#005588"/>
+  <ellipse cx="256" cy="368" rx="18" ry="22" fill="#88ffff"/>
+  <!-- Laser -->
+  <rect x="250" y="290" width="12" height="44" rx="4" fill="#00f5ff" opacity="0.9"/>
+  <ellipse cx="256" cy="290" rx="6" ry="8" fill="white" opacity="0.8"/>
+  <!-- Title -->
+  <text x="256" y="460" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="36" fill="#00f5ff" letter-spacing="2">ALIEN</text>
+  <text x="256" y="498" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="24" fill="#39ff14" letter-spacing="3">INVADERS</text>
+</svg>
